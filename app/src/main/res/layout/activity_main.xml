@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/result_display"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="end"
+        android:textSize="48sp"
+        android:focusable="false"
+        android:inputType="numberDecimal"
+        android:maxLength="15"
+        android:text="0"
+        android:background="@null"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_clear" android:text="C" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_divide" android:text="/" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_multiply" android:text="*" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_backspace" android:text="DEL" android:layout_columnWeight="1" android:layout_gravity="fill" />
+
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_7" android:text="7" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_8" android:text="8" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_9" android:text="9" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_subtract" android:text="-" android:layout_columnWeight="1" android:layout_gravity="fill" />
+
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_4" android:text="4" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_5" android:text="5" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_6" android:text="6" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_add" android:text="+" android:layout_columnWeight="1" android:layout_gravity="fill" />
+
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_1" android:text="1" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_2" android:text="2" android:layout_columnWeight="1" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_3" android:text="3" android:layout_columnWeight="1" android:layout_gravity="fill" />
+
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_equals" android:text="="
+            android:layout_rowSpan="2"
+            android:layout_column="3"
+            android:layout_columnWeight="1"
+            android:layout_gravity="fill" />
+
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_0" android:text="0" android:layout_columnSpan="2" android:layout_columnWeight="2" android:layout_gravity="fill" />
+        <Button style="@style/CalculatorButton" android:id="@+id/btn_decimal" android:text="." android:layout_columnWeight="1" android:layout_gravity="fill" />
+
+    </GridLayout>
+
+</LinearLayout>
